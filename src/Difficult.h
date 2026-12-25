@@ -1,6 +1,7 @@
 #ifndef DEF_REALDIFF_H
 #define DEF_REALDIFF_H
 
+#include <unordered_map>
 #include "Player.h"
 #include "Config.h"
 #include "ScriptMgr.h"
@@ -55,11 +56,11 @@ public:
 	bool HealingDisable{ true };
 	bool DamageDisable{ true };
 
-	std::map<uint32, DifficultData> GuaiDiff;
-	std::map<uint32, DifficultData> AreaDiff;
-	std::map<uint32, DifficultData> ZoneDiff;
-	std::map<uint32, DifficultData> MapDiff;
-	std::map<uint32, SpellDiffData> SpellDiff;
+	std::unordered_map<uint32, DifficultData> GuaiDiff;
+	std::unordered_map<uint32, DifficultData> AreaDiff;
+	std::unordered_map<uint32, DifficultData> ZoneDiff;
+	std::unordered_map<uint32, DifficultData> MapDiff;
+	std::unordered_map<uint32, SpellDiffData> SpellDiff;
 };
 
 #define sDifficult Difficult::instance()
